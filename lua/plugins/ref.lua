@@ -1,6 +1,5 @@
 return {
   "Michael-Zs/ref.nvim",
-  dir = vim.fn.expand("~/Prj/ref.nvim"),
   config = function()
     require("ref").setup({
       prefix = "@",
